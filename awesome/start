@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+config_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
+cursor_settings=$(lua5.3 - "$config_dir" <<'LUA'
+local folder = arg[1]
+package.path = folder .. "/?.lua;" .. package.path
+local config = require("desktop.config")
+print(config.cursor_theme)
+print(config.cursor_size)
+LUA
+)
+mapfile -t cursor <<< "$cursor_settings"
+export XCURSOR_THEME="${cursor[0]}" XCURSOR_SIZE="${cursor[1]}"
+export XDG_SESSION_TYPE=x11 XDG_CURRENT_DESKTOP=awesome
+if [[ -n ${DBUS_SESSION_BUS_ADDRESS:-} ]]; then
+    exec awesome -c "$config_dir/rc.lua"
+fi
+exec dbus-run-session -- awesome -c "$config_dir/rc.lua"

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="@sky@"/><stop offset=".73" stop-color="@horizon@"/><stop offset="1" stop-color="@far@"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="@accent@" stop-opacity=".25"/><stop offset="1" stop-color="@accent@" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moon" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="@fg@" stop-opacity=".86"/><stop offset="1" stop-color="@accent@" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="face" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="@accent@" stop-opacity=".28"/><stop offset="1" stop-color="@accent@" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="@middle@"/><stop offset="1" stop-color="@near@"/>
+    </linearGradient>
+    <pattern id="stars" width="387" height="276" patternUnits="userSpaceOnUse">
+      <g fill="@fg@">
+        <circle cx="24" cy="40" r=".9" opacity=".38"/><circle cx="82" cy="164" r=".8" opacity=".28"/>
+        <circle cx="121" cy="73" r="1" opacity=".30"/><circle cx="198" cy="34" r=".6" opacity=".4"/>
+        <circle cx="254" cy="133" r="1.2" opacity=".46"/><circle cx="311" cy="86" r=".7" opacity=".25"/>
+        <circle cx="358" cy="197" r=".7" opacity=".39"/><circle cx="184" cy="235" r="1" opacity=".28"/>
+      </g>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1920v1080H0z"/>
+  <path fill="url(#stars)" d="M0 0h1920v644H0z"/>
+  <circle cx="1237" cy="371" r="280" fill="url(#halo)"/>
+  <circle cx="1237" cy="371" r="96" fill="url(#moon)"/>
+  <g fill="none" stroke="@fg@" stroke-opacity=".13">
+    <circle cx="1237" cy="371" r="113"/><circle cx="1237" cy="371" r="136" stroke-dasharray="1 9"/>
+    <path d="M1075 371h-81m405 0h104M1237 210v-26m0 348v20"/>
+  </g>
+  <g fill="none" stroke="@fg@" stroke-opacity=".11" stroke-linecap="round">
+    <path d="M278 433h222m-163 13h245m891-4h288m-242 14h269M636 518h175m670 35h380"/>
+    <path d="M587 372h84m81 78h108m-228-138h44m975 45h-105"/>
+  </g>
+  <path fill="@far@" d="M0 658l121-40 114 22 127-83 84 26 145-92 64 48 61-28 109 68 151-38 80 47 75-36 108 19 125-73 68 36 129-83 103 57 78-17 178 124v465H0z"/>
+  <path fill="@middle@" d="M0 731l143-57 82 24 130-67 109 39 124-61 88 41 81-84 94-44 109-113 56 61 30 13 69 83 66 39 67 73 111-44 103 32 78-56 36 14 163-66 181 82v440H0z"/>
+  <path fill="url(#face)" d="M851 522l109-113 56 61 30 13 69 83 66 39 67 73-116-35-76-60-53-26-43-77-23 61-53 37 26-62-71 34-82 43z"/>
+  <path fill="@sky@" opacity=".38" d="M960 409l-23 132-53 37-47 68-193 95 81-87 32-88 94-44z"/>
+  <path fill="@far@" d="M0 801l154-41 124 29 138-35 140 22 132-40 149 36 124-34 124 23 172-38 205 38 114-19 154 31 190-43v350H0z"/>
+  <path fill="url(#water)" d="M0 839l201-26 181 9 206-12 151 20 218-22 151 12 198-13 200 11 202-10 212 19v253H0z"/>
+  <g fill="none" stroke="@accent@" stroke-opacity=".19" stroke-linecap="round">
+    <path d="M699 852h259m93 0h334m-586 21h213m43 0h156m-320 24h264m42 0h76m-244 20h188m-306 19h156m-74 14h96"/>
+    <path d="M490 895h120m729-31h141m-2 57h169m-132 28h76M538 939h169m-413-64h142"/>
+  </g>
+  <path fill="@near@" d="M0 912l154 17 186 18 128 47 142 20 110 66H0zm1920-13l-172 24-104 35-151 34-114 51-43 37h584z"/>
+  <g fill="@near@">
+    <path d="M70 924l30-104 29 104zm38 7l33-115 35 116zm49 9l29-94 26 99zm150 14l22-69 25 81zm1355 23l26-89 27 76zm86-39l33-109 32 101zm34-9l42-132 37 128zm75-13l25-91 26 96z"/>
+  </g>
+</svg>
